@@ -6,13 +6,13 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Navigation;
+namespace Foresi\Vat\Integration\Ui\Navigation;
 
 use Foresi\Identity\Contract\StaffCheck;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationItem;
 use Foresi\Ui\Contract\Navigation\NavigationItemProvider;
-use Foresi\Vat\Infrastructure\Controller\VatController;
+use Foresi\Vat\Integration\Ui\Controller\VatController;
 
 /**
  * The VAT in the sidebar, under Money after the taxes and contributions, for

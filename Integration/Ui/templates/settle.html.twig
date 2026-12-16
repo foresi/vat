@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="vat-settle-form" action="{{ path('app_vat_settle', {key: key}) }}" class="grid gap-4" novalidate data-vat-settle-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::TOKEN')) }}">
         <twig:Ui:TextInput name="note" id="note" :label="'vat.page.settle.note'|trans" :help="'vat.page.settle.note_help'|trans" :value="values.note" :error="errors.note is defined ? errors.note|trans : null" autocomplete="off" />
     </form>
 {% endblock %}

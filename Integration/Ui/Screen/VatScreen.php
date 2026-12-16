@@ -6,12 +6,12 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Screen;
+namespace Foresi\Vat\Integration\Ui\Screen;
 
 use Foresi\Party\Contract\VatPeriodLength;
+use Foresi\Shared\Application\Format\MoneyText;
 use Foresi\Shared\Domain\Money;
 use Foresi\Shared\Domain\MoneyFormat;
-use Foresi\Ui\Format\MoneyText;
 use Foresi\Vat\Application\CalculationStep;
 use Foresi\Vat\Application\PaymentView;
 use Foresi\Vat\Application\PeriodAmounts;
@@ -24,7 +24,7 @@ use Foresi\Vat\Contract\DocumentVat;
 use Foresi\Vat\Contract\PossibleDuplicate;
 use Foresi\Vat\Contract\VatPeriod;
 use Foresi\Vat\Infrastructure\Column\VatPartRow;
-use Foresi\Vat\Infrastructure\Controller\VatController;
+use Foresi\Vat\Integration\Ui\Controller\VatController;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Component\Translation\LocaleSwitcher;
 use Symfony\Contracts\Translation\TranslatorInterface;

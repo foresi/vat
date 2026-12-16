@@ -6,19 +6,19 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Screen;
+namespace Foresi\Vat\Integration\Ui\Screen;
 
 use Foresi\Shared\Application\View\ListSlot;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
 use Foresi\Vat\Application\PeriodView;
 use Foresi\Vat\Application\View\VatPartLists;
 use Foresi\Vat\Application\View\VatPeriodLists;
-use Foresi\Vat\Infrastructure\Column\VatPartColumns;
 use Foresi\Vat\Infrastructure\Column\VatPartRow;
-use Foresi\Vat\Infrastructure\Column\VatPeriodColumns;
-use Foresi\Vat\Infrastructure\Controller\VatController;
+use Foresi\Vat\Integration\Ui\Column\VatPartColumns;
+use Foresi\Vat\Integration\Ui\Column\VatPeriodColumns;
+use Foresi\Vat\Integration\Ui\Controller\VatController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -30,7 +30,6 @@ final readonly class VatTables
     public function __construct(
         private VatPeriodLists $periodLists,
         private VatPartLists $partLists,
-        /** @var ListTables<WorkingState> */
         private ListTables $listTable,
         private FilterSheet $filterSheet,
         private VatScreen $screen,

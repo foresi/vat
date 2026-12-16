@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Column;
+namespace Foresi\Vat\Integration\Ui\Column;
 
 use Foresi\Shared\Domain\Money;
 use Foresi\Shared\Domain\View\AttributeType;
@@ -14,7 +14,7 @@ use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;
 use Foresi\Vat\Application\PeriodView;
 use Foresi\Vat\Application\View\VatPeriodLists;
-use Foresi\Vat\Infrastructure\Screen\VatScreen;
+use Foresi\Vat\Integration\Ui\Screen\VatScreen;
 
 /**
  * The columns of the VAT periods, those the page always showed: the period, locked, its output and

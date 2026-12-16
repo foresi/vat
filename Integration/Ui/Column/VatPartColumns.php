@@ -6,12 +6,13 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Column;
+namespace Foresi\Vat\Integration\Ui\Column;
 
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;
 use Foresi\Vat\Application\View\VatPartLists;
+use Foresi\Vat\Infrastructure\Column\VatPartRow;
 
 /**
  * The columns of the parts of a VAT period, those the sheet always showed: the part, locked, and its

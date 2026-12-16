@@ -11,7 +11,7 @@
 {% extends '@Ui/layout/record.html.twig' %}
 
 {% set crumbs = [{label: 'nav.group.money'|trans}, {label: 'vat.title'|trans, href: path('app_vat', {year: year})}, {label: period.title}] %}
-{% set token = csrf_token(constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::TOKEN')) %}
 {% set record_reload = true %}
 {% set focus = constant('Foresi\\Ui\\Component\\Style::FOCUS') %}
 {% set link = 'text-current underline decoration-control-line underline-offset-2 hover:decoration-ink ' ~ focus %}

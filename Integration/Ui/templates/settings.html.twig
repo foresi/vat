@@ -16,7 +16,7 @@
 
 {% block dialog_body %}
     <form method="post" id="vat-settings-form" action="{{ path('app_vat_settings') }}" class="grid gap-4" novalidate data-vat-settings-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::TOKEN')) }}">
         <twig:Ui:TextInput name="officeAccount" id="officeAccount" :label="'vat.page.settings_form.office_account'|trans" :help="suggestion ? 'vat.page.settings_form.office_account_hint'|trans({hint: suggestion.accountHint}) : null" :value="values.officeAccount" :error="errors.officeAccount is defined ? errors.officeAccount|trans : null" autocomplete="off" />
         <twig:Ui:TextInput name="variableSymbol" id="variableSymbol" :label="'vat.page.settings_form.variable_symbol'|trans" :help="suggestion and suggestion.variableSymbol != '' ? 'vat.page.settings_form.variable_symbol_help'|trans({symbol: suggestion.variableSymbol}) : 'vat.page.settings_form.variable_symbol_help_plain'|trans" :value="values.variableSymbol" :error="errors.variableSymbol is defined ? errors.variableSymbol|trans : null" inputmode="numeric" autocomplete="off" />
         {% if suggestion %}

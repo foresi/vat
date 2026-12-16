@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Vat\Infrastructure\Controller;
+namespace Foresi\Vat\Integration\Ui\Controller;
 
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Shared\Contract\RefusalKind;
@@ -26,8 +26,8 @@ use Foresi\Vat\Application\VatRefused;
 use Foresi\Vat\Application\VatSettingsReads;
 use Foresi\Vat\Application\VatSettingsView;
 use Foresi\Vat\Application\VatSettingsWrites;
-use Foresi\Vat\Infrastructure\Screen\VatScreen;
-use Foresi\Vat\Infrastructure\Screen\VatTables;
+use Foresi\Vat\Integration\Ui\Screen\VatScreen;
+use Foresi\Vat\Integration\Ui\Screen\VatTables;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;

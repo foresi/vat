@@ -9,13 +9,13 @@
 {% set title = 'vat.page.move.title'|trans %}
 {% set crumbs = [{label: 'nav.group.money'|trans}, {label: 'vat.title'|trans, href: path('app_vat')}, {label: title}] %}
 {% set dialog_size = 'sm' %}
-{% set noPeriod = constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::NO_PERIOD') %}
+{% set noPeriod = constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::NO_PERIOD') %}
 
 {% block title %}{{ title }}{% endblock %}
 
 {% block dialog_body %}
     <form method="post" id="vat-move-form" action="{{ path('app_vat_payment_move', {movement: movement}) }}" class="grid gap-4" novalidate data-vat-move-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::TOKEN')) }}">
         {% if back %}<input type="hidden" name="back" value="{{ back }}">{% endif %}
         <twig:Ui:Select name="period" id="period" :label="'vat.page.move.period'|trans" :options="choices|merge({(noPeriod): 'vat.page.move.none'|trans})" :value="values.period" :error="errors.period is defined ? errors.period|trans : null" />
     </form>

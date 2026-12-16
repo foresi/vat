@@ -15,7 +15,7 @@
 
 {% block dialog_body %}
     <form method="post" id="vat-return-amount-form" action="{{ path('app_vat_return_amount', {key: key}) }}" class="grid gap-4" novalidate data-vat-return-amount-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Infrastructure\\Controller\\VatController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Vat\\Integration\\Ui\\Controller\\VatController::TOKEN')) }}">
         <twig:Ui:Select name="direction" id="direction" :label="'vat.page.return_amount.direction'|trans" :options="{payable: 'vat.page.result.payable'|trans, refund: 'vat.page.result.refund'|trans}" :value="values.direction" />
         <twig:Ui:TextInput name="amount" id="amount" :label="'vat.page.return_amount.amount'|trans" :value="values.amount" :error="errors.amount is defined ? errors.amount|trans : null" inputmode="decimal" autocomplete="off" />
     </form>
